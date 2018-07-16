@@ -1,0 +1,1 @@
+(Two sample records demonstrating metadata crosswalk to Dublin Core)

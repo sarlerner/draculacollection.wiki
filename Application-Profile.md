@@ -1,1 +1,1 @@
-(Application Profile Table)
+[Link to our Application Profile Table.](https://github.com/sarlerner/draculacollection/blob/master/ApplicationProfile.pdf)

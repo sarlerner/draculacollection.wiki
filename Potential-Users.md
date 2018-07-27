@@ -1,6 +1,7 @@
-(Potential users, their needs, and metadata considerations made for those users)
+Our collection is designed for scholars of literature, history, cultural anthropology, and media. We wanted the collection to convey the cultural background of each work, and how different iterations of the same Dracula story have evolved and influenced each other. The schema captures both the internal and external context of each item. 
 
-The Dracula Collection is hosted in a university library, open to the public. The primary users are students and professors of the arts, especially those studying film and literature. Staff and students in the humanities could well be expected to use the collection to study how a story can be transmitted and changed across different centuries, cultures, and mediums. Because it's open to the public, horror fans and scholars could also be expected to peruse the collection for study or personal enjoyment. 
+The subject field includes information on the internal content of the material, including the time and location in which the story is set. The external context is in the origininfo field, which includes time and locational data about where and when the item was created, published, or recorded.
 
-With this in mind, our schema was designed to facilitate users interested in the unique qualities of a particular iteration of the Dracula story. Emphasis was placed on detailing the country and/or culture of origin, time period, and how the evolution of the story manifests in the item.
+The related item and bsdRelation fields convey information about how different materials have influenced each other, including references, original forms, and preceding and succeeding works. This allows users to see what materials are direct or indirect adaptations of others, and have a sense of how each work has added to the Dracula story.
 
+With this in mind, our schema was designed to assist users interested in the unique qualities of a particular iteration of the Dracula story. Emphasis was placed on detailing the country and/or culture of origin, time period, and how the evolution of the story manifests in the item.

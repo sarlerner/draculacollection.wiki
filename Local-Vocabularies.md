@@ -1,1 +1,0 @@
-(Information about any local vocabularies developed for the collection)

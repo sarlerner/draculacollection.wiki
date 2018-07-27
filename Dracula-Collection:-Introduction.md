@@ -1,14 +1,3 @@
-* [Introduction](https://github.com/sarlerner/draculacollection/wiki/Introduction)
-* [Potential Users](https://github.com/sarlerner/draculacollection/wiki/Potential-Users)
-* [Controlled Vocabularies](https://github.com/sarlerner/draculacollection/wiki/Controlled-Vocabularies)
-* [Local Vocabularies](https://github.com/sarlerner/draculacollection/wiki/Local-Vocabularies)
-* [Metadata Schema](https://github.com/sarlerner/draculacollection/wiki/Metadata-Schema)
-* [Functional Requirements](https://github.com/sarlerner/draculacollection/wiki/Functional-Requirements)
-* [Application Profile Table](https://github.com/sarlerner/draculacollection/wiki/Application-Profile)
-* [XML Schema](https://github.com/sarlerner/draculacollection/wiki/XML-Schema)
-* [Sample Records](https://github.com/sarlerner/draculacollection/wiki/Sample-Records)
-* [Dublin Core (Crosswalked)](https://github.com/sarlerner/draculacollection/wiki/Dublin-Core)
-
 The first edition of Bram Stoker’s Dracula was published on May 26, 1897. This Gothic horror novel has since given way to numerous literary, theatrical, film, musical and television interpretations, generating a subculture committed to vampire folklore.
 
 The Dracula Collection seeks to gather these works so that researchers may explore the different influences and interpretations of the original story. Its materials have been selected tell a story that reveals how the narrative has evolved in different ways over time and across cultures.

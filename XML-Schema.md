@@ -1,1 +1,1 @@
-(XML Schema .xsd file)
+[Link to our XML Schema.](https://github.com/sarlerner/draculacollection/blob/master/DraculaSchema.xsd)
